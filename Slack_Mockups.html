@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slack Mockups - Sådan Ser Det Ud</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+        
+        .mockup {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+            overflow: hidden;
+        }
+        
+        .mockup-header {
+            background: #36454F;
+            color: white;
+            padding: 20px 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .slack-message {
+            background: #f8f8f8;
+            border-left: 4px solid #028090;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        
+        .slack-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .slack-avatar {
+            width: 40px;
+            height: 40px;
+            background: #028090;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-right: 12px;
+        }
+        
+        .slack-name {
+            font-weight: bold;
+            color: #1d1c1d;
+            font-size: 15px;
+        }
+        
+        .slack-time {
+            color: #616061;
+            font-size: 12px;
+            margin-left: auto;
+        }
+        
+        .slack-content {
+            color: #1d1c1d;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+        
+        .slack-content strong {
+            color: #028090;
+        }
+        
+        .slack-question {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        
+        .slack-question strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .slack-question em {
+            color: #666;
+            font-size: 13px;
+        }
+        
+        .slack-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .slack-button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .btn-primary {
+            background: #028090;
+            color: white;
+        }
+        
+        .btn-secondary {
+            background: #e0e0e0;
+            color: #333;
+        }
+        
+        .btn-danger {
+            background: #d72638;
+            color: white;
+        }
+        
+        .post-preview {
+            background: white;
+            border: 2px solid #e0e0e0;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        
+        .post-label {
+            font-size: 12px;
+            color: #028090;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .post-text {
+            color: #333;
+            line-height: 1.7;
+            font-size: 14px;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .post-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Sådan Ser Det Ud i Slack</h1>
+        
+        <!-- MOCKUP 1: MONDAY MORNING CHECK-IN -->
+        <div class="mockup">
+            <div class="mockup-header">
+                Mandag Morgen kl. 7:00 — Ugentlig Check-In
+            </div>
+            
+            <div class="slack-message">
+                <div class="slack-header">
+                    <div class="slack-avatar">🤖</div>
+                    <div>
+                        <div class="slack-name">AI Assistent</div>
+                        <div class="slack-time">7:00 AM</div>
+                    </div>
+                </div>
+                
+                <div class="slack-content">
+                    <h3 style="margin-bottom: 15px;">🟢 Godmorgen Peter — Ugens indhold</h3>
+                    
+                    <p style="margin-bottom: 15px;"><strong>Kort tjek før jeg laver denne uges opslag:</strong></p>
+                    
+                    <div class="slack-question">
+                        <strong>1️⃣ Større jobs afsluttet i sidste uge?</strong>
+                        <em>Eks: "Ja, separering hos boligforening i Otterup" eller "Ja, omfangsdræn på erhvervsejendom i Odense"</em>
+                    </div>
+                    
+                    <div class="slack-question">
+                        <strong>2️⃣ Har I ledig kapacitet de næste 2 uger?</strong>
+                        <em>Bare svar: Ja / Nej / Delvist</em>
+                    </div>
+                    
+                    <div class="slack-question">
+                        <strong>3️⃣ Noget særligt at fremhæve?</strong>
+                        <em>Eks: "Nyt TV-inspektionsudstyr" eller "Travl med rottespærrer" (eller bare "-" hvis intet)</em>
+                    </div>
+                    
+                    <div style="margin: 20px 0; padding: 15px; background: #e8f5e9; border-radius: 8px;">
+                        <strong style="color: #2e7d32;">📸 Billeder fra jobs (valgfrit men anbefalet):</strong><br>
+                        <span style="font-size: 13px; color: #666;">
+                            • Upload 2-4 billeder her i tråden<br>
+                            • Før/efter billeder er guld værd for LinkedIn<br>
+                            • Eller skriv "brug arkiv" så finder jeg gamle
+                        </span>
+                    </div>
+                    
+                    <p style="font-size: 13px; color: #666; margin-top: 20px;">
+                        ⏰ <strong>Deadline: Kl. 8:00</strong> — derefter kører jeg med det jeg har. Hvis du ikke når det, bruger jeg sæsonrelevant indhold. 🚀
+                    </p>
+                </div>
+            </div>
+            
+            <div class="note">
+                💡 <strong>Peters svar (eksempel):</strong><br>
+                "1. Ja, stort omfangsdræn projekt på erhvervsejendom i Odense<br>
+                2. Ja, ledig fra uge 48<br>
+                3. -"<br><br>
+                + 2 billeder uploaded
+            </div>
+        </div>
+        
+        <!-- MOCKUP 2: APPROVAL REQUEST -->
+        <div class="mockup">
+            <div class="mockup-header">
+                Mandag kl. 10:00 — Godkendelse af Indhold
+            </div>
+            
+            <div class="slack-message">
+                <div class="slack-header">
+                    <div class="slack-avatar">🤖</div>
+                    <div>
+                        <div class="slack-name">AI Assistent</div>
+                        <div class="slack-time">10:00 AM</div>
+                    </div>
+                </div>
+                
+                <div class="slack-content">
+                    <h3 style="margin-bottom: 15px;">✅ Indhold klar til godkendelse</h3>
+                    
+                    <p style="margin-bottom: 20px;"><strong>Uge 47</strong> • 4 opslag genereret</p>
+                    
+                    <div class="post-preview">
+                        <div class="post-label">📍 LinkedIn Post 1 (Mandag kl. 8:00) — B2B Project Showcase</div>
+                        <div class="post-text">
+                            "Afsluttede omfangsdræn-projekt på erhvervsejendom i Odense i sidste uge. 300 meter dræn omkring 2.400 m² lagerhal. Projektet blev gennemført uden forstyrrelser af igangværende drift.<br><br>
+                            Vi har erfaring med planlægning og koordinering af denne type projekter. Ring på 29 89 39 73 for dialog om kommende projekter."
+                        </div>
+                        <div class="post-image">📷 Billede: Før/Efter</div>
+                    </div>
+                    
+                    <div class="post-preview">
+                        <div class="post-label">📍 Facebook Post (Onsdag kl. 12:00) — Lokale kunder</div>
+                        <div class="post-text">
+                            "Der kommer kraftig regn til Fyn i weekenden — har du tjekket om din højvandslukke virker? Vi kan hjælpe med service og udskiftning. Ring på 29 89 39 73."
+                        </div>
+                    </div>
+                    
+                    <div class="post-preview">
+                        <div class="post-label">📍 LinkedIn Post 2 (Torsdag kl. 10:00) — B2B Industry Insight</div>
+                        <div class="post-text">
+                            "Vi oplever stigende efterspørgsel på TV-inspektion før ejendomshandel — både for private villaer og erhvervsejendomme. Det giver køber og sælger tryghed og kan forhindre dyre overraskelser efter købet."
+                        </div>
+                    </div>
+                    
+                    <div class="post-preview">
+                        <div class="post-label">📍 Google My Business (Fredag kl. 14:00)</div>
+                        <div class="post-text">
+                            "Travl uge med omfangsdræn i Bogense-området. Vi har fortsat kapacitet til nye opgaver. Ring på 29 89 39 73 for aftale om besigtigelse."
+                        </div>
+                        <div class="post-image">📷 Billede: Arbejde i gang</div>
+                    </div>
+                    
+                    <div style="margin: 20px 0; padding: 15px; background: #fff3cd; border-radius: 8px; border-left: 4px solid #ffc107;">
+                        <strong style="color: #856404;">⚠️ TJEK VENLIGST:</strong><br>
+                        <span style="font-size: 13px; color: #856404;">
+                            ☐ Ingen ansigter uden tilladelse<br>
+                            ☐ Ingen konkrete adresser synlige<br>
+                            ☐ Kunden er OK med at dele billeder<br>
+                            ☐ Tekst er korrekt og professionel
+                        </span>
+                    </div>
+                    
+                    <div class="slack-buttons">
+                        <button class="slack-button btn-primary">✅ Godkend alle</button>
+                        <button class="slack-button btn-secondary">✏️ Lav rettelser</button>
+                        <button class="slack-button btn-danger">❌ Afvis</button>
+                    </div>
+                    
+                    <p style="font-size: 12px; color: #666; margin-top: 15px;">
+                        Hvis du ikke svarer inden kl. 20:00 i dag, godkender jeg automatisk og poster som planlagt.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="note">
+                💡 <strong>Peters handling:</strong> Klikker "✅ Godkend alle" (1 klik, 10 sekunder)
+            </div>
+        </div>
+        
+        <!-- MOCKUP 3: CONFIRMATION -->
+        <div class="mockup">
+            <div class="mockup-header">
+                Mandag kl. 10:05 — Bekræftelse
+            </div>
+            
+            <div class="slack-message">
+                <div class="slack-header">
+                    <div class="slack-avatar">✅</div>
+                    <div>
+                        <div class="slack-name">AI Assistent</div>
+                        <div class="slack-time">10:05 AM</div>
+                    </div>
+                </div>
+                
+                <div class="slack-content">
+                    <h3 style="margin-bottom: 15px;">✅ Alle opslag for uge 47 er planlagt!</h3>
+                    
+                    <p style="margin-bottom: 15px;"><strong>📅 Publishing Schedule:</strong></p>
+                    
+                    <ul style="list-style: none; padding: 0; margin: 0 0 20px 0;">
+                        <li style="padding: 8px 0; border-bottom: 1px solid #eee;">• Mandag kl. 8: LinkedIn (B2B showcase)</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid #eee;">• Onsdag kl. 12: Facebook (lokalt)</li>
+                        <li style="padding: 8px 0; border-bottom: 1px solid #eee;">• Torsdag kl. 10: LinkedIn (B2B insight)</li>
+                        <li style="padding: 8px 0;">• Fredag kl. 14: Google My Business</li>
+                    </ul>
+                    
+                    <p style="font-size: 14px; color: #666;">
+                        Du får en notifikation når hver opslag går live. 🚀
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SUMMARY -->
+        <div style="background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); text-align: center;">
+            <h2 style="color: #36454F; margin-bottom: 20px;">Det Er Så Simpelt</h2>
+            <p style="font-size: 18px; color: #666; margin-bottom: 30px;">
+                3 beskeder i Slack. 3 minutter total om ugen.<br>
+                Resten kører automatisk.
+            </p>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 700px; margin: 0 auto;">
+                <div style="padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">📝</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">Mandag 7:00</div>
+                    <div style="font-size: 13px; color: #666;">Svar på 3 spørgsmål</div>
+                    <div style="margin-top: 10px; color: #028090; font-weight: bold;">2 min</div>
+                </div>
+                
+                <div style="padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">✅</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">Mandag 10:00</div>
+                    <div style="font-size: 13px; color: #666;">Godkend indhold</div>
+                    <div style="margin-top: 10px; color: #028090; font-weight: bold;">1 min</div>
+                </div>
+                
+                <div style="padding: 20px; background: #f9f9f9; border-radius: 8px;">
+                    <div style="font-size: 32px; margin-bottom: 10px;">🚀</div>
+                    <div style="font-weight: bold; margin-bottom: 5px;">Hele ugen</div>
+                    <div style="font-size: 13px; color: #666;">Poster går live</div>
+                    <div style="margin-top: 10px; color: #028090; font-weight: bold;">0 min</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
